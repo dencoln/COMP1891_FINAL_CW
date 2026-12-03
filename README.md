@@ -1,5 +1,7 @@
-﻿# COMP1891 Coursework
+﻿# COMP1891 coursework
 
-Main notebook: `COMP1891_Coursework.ipynb`.
+This repository contains the coursework report and supporting materials.
 
-`Expressions/` contains six example expression images and `sources.csv` with image attribution. To run the complete notebook, also provide the coursework datasets and other dependencies referenced in the notebook.
+- `COMP1891_001493229_COURSEWORK.docx`: editable report.
+- `COMP1891_Coursework.ipynb`: analysis notebook, if included.
+- `Expressions/`: expression reference images and source information, if included.
