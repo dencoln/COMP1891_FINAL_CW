@@ -1,0 +1,47 @@
+filename,reference_label,visual_note,annotation_status
+fig1.jpg,Happy,Visible smile and teeth,AI-assisted provisional visible-pattern label; not expert ground truth
+fig2.jpg,Uncertain,Asymmetric mouth and low contrast; ambiguous,AI-assisted provisional visible-pattern label; not expert ground truth
+fig3.jpg,Sad,Inner brows raised; downturned mouth,AI-assisted provisional visible-pattern label; not expert ground truth
+fig4.jpg,Happy,Visible broad smile,AI-assisted provisional visible-pattern label; not expert ground truth
+fig5.jpg,Frightful,Raised inner brows; tense open mouth,AI-assisted provisional visible-pattern label; not expert ground truth
+fig6.jpg,Uncertain,Tilted pose; unclear lower face,AI-assisted provisional visible-pattern label; not expert ground truth
+fig7.jpg,Happy,Broad smile,AI-assisted provisional visible-pattern label; not expert ground truth
+fig8.jpg,Happy,Mild smile with visible teeth,AI-assisted provisional visible-pattern label; not expert ground truth
+fig9.jpg,Angry,Furrowed brows; tense open mouth,AI-assisted provisional visible-pattern label; not expert ground truth
+fig10.jpg,Angry,Strong brow furrow; pressed lips,AI-assisted provisional visible-pattern label; not expert ground truth
+fig11.jpg,Happy,Visible smile despite dark lighting,AI-assisted provisional visible-pattern label; not expert ground truth
+fig12.jpg,Happy,Smile with teeth,AI-assisted provisional visible-pattern label; not expert ground truth
+fig13.jpg,Happy,Visible smile; watermark,AI-assisted provisional visible-pattern label; not expert ground truth
+fig14.jpg,Angry,Brow furrow and downturned lips,AI-assisted provisional visible-pattern label; not expert ground truth
+fig15.jpg,Neutral,Relaxed mouth; no strong cue,AI-assisted provisional visible-pattern label; not expert ground truth
+fig16.jpg,Neutral,No strong brow or mouth cue; glasses and moustache,AI-assisted provisional visible-pattern label; not expert ground truth
+fig17.jpg,Sad,Downturned mouth and lowered gaze,AI-assisted provisional visible-pattern label; not expert ground truth
+fig18.jpg,Sad,Tense downturned mouth; raised inner brows,AI-assisted provisional visible-pattern label; not expert ground truth
+fig19.jpg,Sad,Downward gaze and downturned lips,AI-assisted provisional visible-pattern label; not expert ground truth
+fig20.jpg,Neutral,Closed relaxed mouth; frontal face,AI-assisted provisional visible-pattern label; not expert ground truth
+fig21.jpg,Uncertain,Low contrast and obscured facial detail,AI-assisted provisional visible-pattern label; not expert ground truth
+fig22.jpg,Surprised,Wide eyes and round open mouth,AI-assisted provisional visible-pattern label; not expert ground truth
+fig23.jpg,Surprised,Wide eyes; hands at cheeks; open mouth,AI-assisted provisional visible-pattern label; not expert ground truth
+fig24.jpg,Frightful,Wide eyes and stretched open mouth; ambiguous scream-like pattern,AI-assisted provisional visible-pattern label; not expert ground truth
+fig25.jpg,Angry,Furrowed brows and tense lips,AI-assisted provisional visible-pattern label; not expert ground truth
+fig26.jpg,Surprised,Round open mouth and raised brows,AI-assisted provisional visible-pattern label; not expert ground truth
+fig27.jpg,Surprised,Open mouth and raised brows; fear/surprise ambiguous,AI-assisted provisional visible-pattern label; not expert ground truth
+fig28.jpg,Surprised,Open mouth and raised brows,AI-assisted provisional visible-pattern label; not expert ground truth
+fig29.jpg,Surprised,Open mouth and raised brows,AI-assisted provisional visible-pattern label; not expert ground truth
+fig30.jpg,Frightful,Raised inner brows and tense mouth; sadness/fear ambiguous,AI-assisted provisional visible-pattern label; not expert ground truth
+fig31.jpg,Happy,Broad open smile,AI-assisted provisional visible-pattern label; not expert ground truth
+fig32.jpg,Surprised,Raised brows; hand covering mouth,AI-assisted provisional visible-pattern label; not expert ground truth
+fig33.jpg,Happy,Broad smile,AI-assisted provisional visible-pattern label; not expert ground truth
+fig34.jpg,Happy,Mild smile in low contrast,AI-assisted provisional visible-pattern label; not expert ground truth
+fig35.jpg,Uncertain,Nose/mouth contraction outside the six-label scheme,AI-assisted provisional visible-pattern label; not expert ground truth
+fig36.jpg,Sad,Raised inner brows; downturned lips,AI-assisted provisional visible-pattern label; not expert ground truth
+fig37.jpg,Angry,Brow furrow and pressed lips; low resolution,AI-assisted provisional visible-pattern label; not expert ground truth
+fig38.jpg,Angry,Brow furrow and tense mouth,AI-assisted provisional visible-pattern label; not expert ground truth
+fig39.jpg,Angry,Brow furrow; watermark and glasses,AI-assisted provisional visible-pattern label; not expert ground truth
+fig40.jpg,Uncertain,Closed eyes and open mouth; insufficient context,AI-assisted provisional visible-pattern label; not expert ground truth
+fig41.jpg,Uncertain,Oblique pose and tense mouth; outside/ambiguous,AI-assisted provisional visible-pattern label; not expert ground truth
+fig42.jpg,Happy,Broad open smile,AI-assisted provisional visible-pattern label; not expert ground truth
+fig43.jpg,Happy,Broad smile; glasses and watermark,AI-assisted provisional visible-pattern label; not expert ground truth
+fig44.jpg,Happy,Visible smile in dark image,AI-assisted provisional visible-pattern label; not expert ground truth
+fig45.jpg,Surprised,Wide eyes; round open mouth,AI-assisted provisional visible-pattern label; not expert ground truth
+fig46.jpg,Happy,Visible smile; watermark,AI-assisted provisional visible-pattern label; not expert ground truth
